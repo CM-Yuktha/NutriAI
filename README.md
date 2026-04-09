@@ -1,6 +1,6 @@
-# NutriVisionAI
+# Āhāra-Viśleṣaṇam
 
-NutriVisionAI is a full-stack food recognition and nutrition analysis app. Upload or capture a meal photo, and the app runs a multimodal pipeline to identify the dish, detect ingredients, estimate nutrients, and show dashboard/history views for tracking meals over time.
+Āhāra-Viśleṣaṇam is a full-stack food recognition and nutrition analysis app. Upload or capture a meal photo, and the app runs a multimodal pipeline to identify the dish, detect ingredients, estimate nutrients, and show dashboard/history views for tracking meals over time.
 
 ## Features
 
